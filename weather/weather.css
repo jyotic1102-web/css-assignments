@@ -1,0 +1,64 @@
+body {
+  background-color: #dff3ff;
+  background-image: linear-gradient(#a7dcff, transparent);
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-attachment: fixed;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: #12345a;
+  max-width: 400px;
+  margin: 25px auto;
+  padding: 0 12px;
+}
+
+.weather, .forecast {
+  padding: 18px;
+  margin-bottom: 16px;
+  border-radius: 18px;
+}
+
+h2, p {
+  margin: 0;
+}
+
+.weather {
+  background: linear-gradient(135deg, #0064ba, #0086aa);
+  color: white;
+}
+
+.sun {
+  font-size: 80px;
+  color: gold;
+  animation: float 2s infinite alternate;
+}
+
+@keyframes float {
+  from { transform: translateY(5px); }
+  to { transform: translateY(-5px); }
+}
+
+strong {
+  font-size: 40px;
+}
+
+.forecast {
+  background: radial-gradient(white, #edf8ff);
+}
+
+.forecast h2 {
+  margin-bottom: 12px;
+}
+
+.forecast p {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr auto;
+  text-align: left;
+  padding: 12px 0;
+  border-top: 1px solid #c9e2f2;
+  font-size: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sun { animation: none; }
+}
