@@ -1,0 +1,72 @@
+body {
+  background-color: #fff4df;
+  color: #422519;
+  font-family: Arial, sans-serif;
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 0 16px;
+}
+
+h1 {
+  font-family: Georgia, serif;
+  text-align: center;
+  text-transform: uppercase;
+  text-shadow: 2px 2px #ffca80;
+  color: #932e14;
+  margin-bottom: 8px;
+}
+
+.tagline {
+  text-align: center;
+  font-style: italic;
+  text-decoration: underline;
+}
+
+section {
+  background-color: white;
+  padding: 20px;
+  margin: 22px 0;
+  border-radius: 12px;
+  box-shadow: 2px 4px 10px #e1caab;
+}
+
+h2 {
+  font-family: Georgia, serif;
+  color: #236041;
+  margin: 0;
+  border-bottom: 2px solid #efdaba;
+  padding-bottom: 8px;
+}
+
+h3 {
+  text-transform: capitalize;
+  margin-bottom: 6px;
+}
+
+h3:hover {
+  transform: translateX(5px);
+}
+
+span {
+  float: right;
+  color: #932e14;
+}
+
+section p {
+  text-indent: 15px;
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.offer {
+  background-color: #a33116;
+  color: white;
+  text-align: center;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-shadow: 1px 1px #561803;
+  box-shadow: 2px 4px 8px #dcb898;
+  transform: rotate(-2deg);
+  padding: 14px;
+}
